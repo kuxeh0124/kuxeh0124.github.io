@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "ASCENSION — Training RPG",
+  "short_name": "Ascension",
+  "description": "Strength, conditioning and recovery quests.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c101a",
+  "theme_color": "#111623",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
